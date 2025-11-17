@@ -1,0 +1,6 @@
+analyse_image/datas/fashion-mnist_test.csv
+analyse_image/datas/fashion-mnist_train.csv
+analyse_image/datas/t10k-images.idx3-ubyte
+analyse_image/datas/t10k-labels.idx1-ubyte
+analyse_image/datas/train-images.idx3-ubyte
+analyse_image/datas/train-labels.idx1-ubyte
